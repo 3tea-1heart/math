@@ -1,53 +1,13 @@
-# Readme
+# OpenAI 数学研究手稿 · 阅读分叉
 
-This repository contains mathematical manuscripts and supporting proof artifacts produced by an unnamed internal OpenAI model. 
+这是 [OpenAI 数学手稿库](https://github.com/openai/math) 的个人分叉，适合浏览模型在开放数学问题上生成的手稿、证明材料和部分 Lean 形式化。手稿与核验材料来自上游；这里不是另一套原创论文，也不代表 OpenAI 的最新版本。
 
-As part of model development, we evaluate our models on open research problems. We expanded these evaluations after performance on our existing mathematical evaluations saturated. Some outputs build upon earlier results produced by the models.
+## 从哪里读起
 
-This collection includes results at different stages of verification. Not all have accompanying Lean formalizations. We will continue to update this repository with Lean formalizations as we obtain them. 
+1. 打开[研究概览](overview.pdf)，按学科找感兴趣的成果组。一组可能包含主结果、引理、推论或另一种证明。
+2. 在[手稿目录](CONTENTS.md)查论文，再到 [`preprints/`](preprints/) 看 PDF、源文件、构建说明和 BibTeX。引用时请使用各论文自己的条目和版本。
+3. 要核验证明，先查[形式化清单](lean/formalization.yaml)，再按 [Lean 指南](lean/README.md)和 [Comparator 核验说明](lean/ComparatorChallenges/README.md)检查对应结果。通常只需要编译相关条目，不必一次编译整库。
 
-Some of the unformalized results could have issues. We will endeavor to fix any such issues quickly.
-We are also exploring community-hosted repositories for these materials. 
+## 来源与版本
 
-In our view, these manuscripts are best understood as a form of raw research data, rather than polished academic papers. We defer to the math community completely on matters of credit, precedence, and concurrent work.
-
-## Navigating the collection
-
-The current catalogue contains 721 manuscripts organized into 373 families. A family groups related papers, which may include a principal result, companion arguments, consequences, or alternative proofs. Each family is classified by mathematical discipline.
-
-- Start with the [overview](overview.pdf) for descriptions of the families.
-- Use the [manuscript map](CONTENTS.md) to find individual papers and their supporting materials.
-- The [`preprints/`](preprints/) directory contains PDFs, source files, and manuscript-specific citation and build instructions.
-- The [Lean library](lean/README.md) and [formalization catalogue](lean/formalization.yaml) describe the available formal proofs, their associated papers, and verification configurations. See the [Comparator instructions](lean/ComparatorChallenges/README.md) for additional checking instructions. The repository has ~42% top-line results formalized.
-- Updates to the repo are described in the [history](history.md).
-
-### Reasoning summaries
-
-We are also releasing abridged summaries of the model's reasoning, covering the following results:
-
-| Family | Subject |
-|---|---|
-| 007 | [Ordinary two-point correlations of multiplicative functions](reasoning_traces/ordinary-two-point-correlations.pdf) |
-| 017 | [The irrationality exponent of π](reasoning_traces/irrationality-exponent-of-pi.pdf) |
-| 087 | [Symmetric and general Mahler conjectures](reasoning_traces/symmetric-and-general-mahler-conjectures.pdf) |
-| 102 | [Ordinary NP-hardness at the basic semidefinite threshold](reasoning_traces/basic-semidefinite-threshold-np-hardness.pdf) |
-| 159 | [Quasipolynomial bounds for arithmetic progressions](reasoning_traces/quasipolynomial-arithmetic-progressions.pdf) |
-| 197 | [Kaplansky's direct-finiteness conjecture in characteristic two](reasoning_traces/kaplansky-direct-finiteness-characteristic-two.pdf) |
-| 221 | [The Mézard–Parisi formula for diluted spin glasses](reasoning_traces/mezard-parisi-formula.pdf) |
-| 271 | [Spontaneous magnetization in the quantum Heisenberg ferromagnet](reasoning_traces/spontaneous-magnetization-quantum-heisenberg-ferromagnet.pdf) |
-| 287 | [Isomorphism of free group factors](reasoning_traces/free-group-factor-isomorphism.pdf) |
-| 362 | [The three-dimensional relativistic Vlasov–Maxwell system](reasoning_traces/relativistic-vlasov-maxwell.pdf) |
-
-
-## How the results were produced
-
-The vast majority of results were obtained with the same procedure using an unreleased internal OpenAI model. On average, each result used three hours of ChatGPT Pro thinking compute with that model. Over the course of the evaluation, the model was posed approximately 4,000 problems. Aggregating the output into result families and manuscripts and requiring an appropriate level of significance led to the catalog outlined above.
-
-Exceptions to this fixed procedure include work on a zero-free region for the Riemann zeta function and proof of the Hodge Conjecture for CM abelian varieties. Additionally, the writeup for the Re(s) > 11/12 zero-free region for the Riemann zeta function was human edited for readability. 
-
-
-## Versions and citations
-
-We will preserve the public release history of this collection. Corrections and revisions will be recorded as new versions, with previously released versions remaining accessible. 
-
-To cite the individual manuscript, use the BibTeX block in its directory. 
+这些材料来自 OpenAI 用内部模型探索开放问题的研究评估。上游将它们视为原始研究材料：不是所有手稿都有 Lean 证明，已形式化的部分也不代表整篇手稿都通过校验。本分叉所据的[上游快照](https://github.com/openai/math/tree/4eaee87548250b2682affda7d05d947c05554bae)的目录记载了 373 组、721 篇手稿。更正、撤回与旧版见[本快照更新记录](history.md)；最新结果请查[上游 README](https://github.com/openai/math#readme)与[上游更新记录](https://github.com/openai/math/blob/main/history.md)。许可见 [LICENSE](LICENSE)。
